@@ -30,6 +30,9 @@ export default {
     },
   },
   plugins: [daisyui],
+  daisyui: {
+    logs: false, // Prevents daisyUI from printing the banner on initialization
+  },
 };
 // Background: #FFFFFF — Pure white for a bright, clean canvas.
 // Primary Text: #333333 — Dark gray for excellent readability and contrast.

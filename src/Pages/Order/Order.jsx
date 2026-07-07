@@ -5,7 +5,7 @@ import {
 } from "../../redux/api/apiSlice.js";
 import { useState } from "react";
 import { TbCurrencyTaka, TbListDetails } from "react-icons/tb";
-import { MdDetails, MdOutlineRemoveShoppingCart } from "react-icons/md";
+import { MdOutlineRemoveShoppingCart } from "react-icons/md";
 import { Link } from "react-router-dom";
 import errorRobo from "../../assets/images/error-page.png";
 
@@ -187,7 +187,7 @@ const Order = () => {
                       >
                         <TbListDetails />
                         <p className="font-secondaryFont text-xs font-bold text-gray-500">
-                          <MdDetails />
+                          Details
                         </p>
                       </button>
                       <button

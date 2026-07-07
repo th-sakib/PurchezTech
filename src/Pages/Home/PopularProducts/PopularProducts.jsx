@@ -1,4 +1,3 @@
-import React from "react";
 import { useGetPopularProductsQuery } from "../../../redux/api/apiSlice";
 import ProductCard from "../../../Components/ProductCard";
 import { cn } from "../../../lib/cn";
@@ -11,7 +10,6 @@ const PopularProducts = ({ className }) => {
   } = useGetPopularProductsQuery();
 
   const popularProducts = fetchData?.data?.popularProducts;
-  console.log(popularProducts);
 
   return (
     <div className={(cn("relative my-5 lg:px-0"), className)}>
