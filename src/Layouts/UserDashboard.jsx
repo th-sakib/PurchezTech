@@ -51,22 +51,22 @@ const UserDashboard = () => {
   return (
     <div className="bg-white">
       {/* lg devices nav  */}
-      <div className="mx-auto sticky top-0 left-0 z-50 border-b border-slate-300 bg-white">
+      <div className="sticky left-0 top-0 z-50 mx-auto border-b border-slate-300 bg-white">
         <Navbar />
       </div>
       {/* small devices navbar  */}
-      <div className="fixed z-50 bottom-2 left-2/4 -translate-x-2/4  md:hidden">
+      <div className="fixed bottom-2 left-2/4 z-50 -translate-x-2/4 md:hidden">
         <SmallDNav />
       </div>
 
-      <div className="md:max-w-[88%] max-w-[90vw] lg:max-w-[95vw] xxl:max-w-[1450px] mx-auto font-sans text-primary-color flex flex-row-reverse md:gap-12 justify-end bg-white relative">
+      <div className="relative mx-auto flex max-w-[90vw] flex-row-reverse justify-end bg-white font-sans text-primary-color md:max-w-[88%] md:gap-12 lg:max-w-[95vw] xxl:max-w-[1450px]">
         {/* Second part of layout (non sidebar) */}
-        <div className="w-full bg-white">
+        <div className="ml-2 w-full bg-white">
           <Outlet />
         </div>
 
         {/* Side bar - drawer */}
-        <nav className="fixed top-12 left-1 md:left-auto menu text-base-content py-9 md:py-4 px-2 bg-white md:h-screen m-2 md:ml-3  md:block border-r border-slate-300 border-b md:border-b-0">
+        <nav className="menu fixed left-1 top-12 m-2 border-b border-r border-slate-300 bg-white px-2 py-9 text-base-content md:left-auto md:ml-3 md:block md:h-screen md:border-b-0 md:py-4">
           {sidebarContentLinks.map((item) => (
             <li key={item.id} className="text-base">
               <NavLink to={item.path}>
@@ -77,7 +77,7 @@ const UserDashboard = () => {
                     </span>
                     <span
                       className={`hidden md:block ${
-                        isActive ? "text-black font-bold" : ""
+                        isActive ? "font-bold text-black" : ""
                       }`}
                     >
                       {item.label}
@@ -89,7 +89,7 @@ const UserDashboard = () => {
           ))}
 
           <button
-            className="flex justify-center items-center hover:text-error md:hidden mt-2 ml-1"
+            className="ml-1 mt-2 flex items-center justify-center hover:text-error md:hidden"
             type="button"
             onClick={handleLogout}
           >
